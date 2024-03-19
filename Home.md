@@ -21,13 +21,14 @@ May is responsible for keeping in contact with them.
 
 ## Team!
 
-* May Gan (Project Manager)
-* John Moore (Tech Lead)
-* Jos Badenas
-* Henry Gao
-* Ezekiel Ko
-* Charles Leng
-* Daniella Lim-Yip
-* Jerry Nguyen
-* Yutaka Oishi
-* Alexis Ye
+* **Project Manager:** May Gan 
+* **Tech Lead:** John Moore
+* **Designer:** Daniella Lim-Yip
+* **Developer:** Jos Badenas
+* **Developer:** Henry Gao
+* **Developer:** Ezekiel Ko
+* **Developer:** Charles Leng
+* **Developer:** Daniella Lim-Yip
+* **Developer:** Jerry Nguyen
+* **Developer:** Yutaka Oishi
+* **Developer:** Alexis Ye
