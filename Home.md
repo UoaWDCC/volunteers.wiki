@@ -4,7 +4,7 @@ Welcome to the UoAVOL volunteers wiki!
 
 **Problem:** The UoA Volunteers Club want a way to track how many hours their members spend volunteering. They do not have a way of doing this currently, since volunteering sign-ups are done through third party forms.
 
-**Solution:** We make a web app for members to track which events they sign up to, and record their number of hours.
+**Solution:** We make a web app for members that can track which events they sign up to, and record their number of hours.
 
 | Client requirements  | Tech implementation |
 | -------------------- | ------------------- |
