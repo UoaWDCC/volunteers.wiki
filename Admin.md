@@ -1,10 +1,10 @@
 # Year Plan
-## Semester 1
+### Semester 1
 * ~~Week 2 - Projects Launch Night~~
 * ~~Week 4 - Projects Teams Begins~~
 * Week 9/10 - **Milestone 1**
 
-## Semester 2
+### Semester 2
 * Week 4 - Milestone 2
 * Week 8 - Final Demo
 * Week 10/11 Projects Celebration
