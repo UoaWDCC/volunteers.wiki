@@ -6,9 +6,11 @@
 * Introductions / icebreaker
 * Project introduction
 * [Meetings](https://www.when2meet.com/?24238587-giSNm) --> sort out regular meetings
-* GitHub introduction --> everyone should be on GitHub but someone is missing
-    * Wiki
-    * Pull Requests
-    * Projects board
-    * Workflow
+* What we are using:
+    * Git/GitHub (Version Control)
+    * **F**irebase, **E**xpress, **R**eact, **N**ode.js
+    * Figma (Design)
+    * GitHub Projects (Kanban board)
+    * GitHub Wiki (Documentation)
+* GitHub workflow intro + demo ticket --> everyone should be on GitHub but someone is missing
 * Installing repo and setting up dev environment for everyone
