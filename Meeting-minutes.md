@@ -4,6 +4,7 @@
 ### Agenda:
 * Welcome and congratulations!
 * Introductions / icebreaker
+* Expectations
 * Project introduction
 * [Meetings](https://www.when2meet.com/?24238587-giSNm) --> sort out regular meetings
 * What we are using:
