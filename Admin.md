@@ -24,4 +24,7 @@ Our sprint cycle will be every 2 weeks.
 * Chat Standup
 * **Dev session**
 
+![image](https://github.com/UoaWDCC/volunteers/assets/119158272/97bd67c1-7b04-4a6b-80a8-05f96630740d)
+
+
 # Ticket Lifecycle
