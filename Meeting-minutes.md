@@ -19,3 +19,4 @@
 * next meeting next next Tuesday 5-6pm (2 April)
 * Until then, devs follow video series + setup dev environment
 * Daniella begins designing
+    * Profile page, browse events page, Admin view page, 
