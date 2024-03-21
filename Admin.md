@@ -16,12 +16,12 @@ Our sprint cycle will be every 2 weeks.
 ### Week 1
 * Client updates (just PM and client to get new requirements)
 * Backlog refinement meeting (just PM and TL)
-* Sprint Review, Retro and Planning (2hr, everybody)
+* **Sprint Review, Retro and Planning (2hr, everybody)**
 * Chat Standup
-* Dev session
+* **Dev session**
 ### Week 2
-* Mid-sprint catchup (1-2 hours)
+* **Mid-sprint catchup (1-2 hours)**
 * Chat Standup
-* Dev session 
+* **Dev session**
 
 # Ticket Lifecycle
