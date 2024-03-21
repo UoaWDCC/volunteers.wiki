@@ -18,7 +18,7 @@
 * Installing repo and setting up dev environment for everyone
 
 ### Takeaways:
-* Next meeting on next next Tuesday 5-6pm (2 April)
+* Next meeting on next next Tuesday 5-6pm (2 April) on campus
 * Devs: follow video series + setup dev environment
 * Daniella (designer) begins designing
     * Profile page, browse events page, Admin view page, 
