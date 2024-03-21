@@ -5,7 +5,7 @@
 * Welcome and congratulations!
 * Introductions / icebreaker
 * Project introduction
-* Sprint layout --> sort out regular meetings
+* [Meetings](https://www.when2meet.com/?24238587-giSNm) --> sort out regular meetings
 * GitHub introduction --> everyone should be on GitHub but someone is missing
     * Wiki
     * Pull Requests
