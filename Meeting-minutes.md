@@ -1,5 +1,6 @@
 ## First meeting!
-
+**Time:** 21/03/2024, 6-7pm \
+**Attendees:** 
 ### Agenda:
 * Welcome and congratulations!
 * Introductions / icebreaker
