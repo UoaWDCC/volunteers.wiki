@@ -1,12 +1,13 @@
 ## First meeting!
 **Time:** 21/03/2024, 6-7pm \
-**Attendees:** 
+**Attendees:** May, Alexis, Daniella, Charles, Yutaka, Jerry, Jos, John (online) \
+**Missing:** Ezekiel, Henry
 ### Agenda:
 * Welcome and congratulations!
 * Introductions / icebreaker
 * Expectations
 * Project introduction
-* [Meetings](https://www.when2meet.com/?24238587-giSNm) --> sort out regular meetings
+* [Meetings](https://www.when2meet.com/?24238587-giSNm) --> sort out regular meetings Tuesdays 5-6pm
 * What we are using:
     * Git/GitHub (Version Control)
     * **F**irebase, **E**xpress, **R**eact, **N**ode.js
