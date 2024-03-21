@@ -28,7 +28,6 @@ May is responsible for keeping in contact with them.
 * **Developer:** Henry Gao
 * **Developer:** Ezekiel Ko
 * **Developer:** Charles Leng
-* **Developer:** Daniella Lim-Yip
 * **Developer:** Jerry Nguyen
 * **Developer:** Yutaka Oishi
 * **Developer:** Alexis Ye
