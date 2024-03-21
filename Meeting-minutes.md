@@ -19,6 +19,6 @@
 
 ### Takeaways:
 * Next meeting on next next Tuesday 5-6pm (2 April) on campus
-* Devs: follow video series + setup dev environment
+* Devs: follow video series [Full React tutorial](https://www.youtube.com/watch?v=j942wKiXFu8), [MERN Stack Tutorial(https://www.youtube.com/watch?v=98BzS5Oz5E4) + setup dev environment
 * Daniella (designer) begins designing
     * Profile page, browse events page, Admin view page, 
