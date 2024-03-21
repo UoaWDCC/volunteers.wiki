@@ -17,6 +17,6 @@
 * GitHub workflow intro + demo ticket --> everyone should be on GitHub but someone is missing
 * Installing repo and setting up dev environment for everyone
 
-next meeting next next Tuesday 5-6pm (2 April)
-Until then, devs follow video series + setup dev environment
-Designer begin designing
+* next meeting next next Tuesday 5-6pm (2 April)
+* Until then, devs follow video series + setup dev environment
+* Daniella begins designing
