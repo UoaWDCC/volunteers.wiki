@@ -22,3 +22,4 @@
 * Devs: follow video series [Full React tutorial](https://www.youtube.com/watch?v=j942wKiXFu8), [MERN Stack Tutorial](https://www.youtube.com/watch?v=98BzS5Oz5E4) + setup dev environment
 * Daniella (designer) begins designing
     * Profile page, browse events page, Admin view page, 
+* Next meeting go through Git
