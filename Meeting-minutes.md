@@ -11,7 +11,8 @@
 * If we have time: practice using git, making PRs, merging
 * Developers get a story to work on for the sprint
 
-
+## Takeaways
+* Fix Fly deployment to staging
 
 # Meeting #1
 **Time:** 21/03/2024, 6-7pm \
