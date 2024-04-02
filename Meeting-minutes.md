@@ -1,6 +1,6 @@
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
-**Attendees:** May, Alexis \
+**Attendees:** May, Alexis, Daniella \
 **Missing:** \
 
 ## Agenda
