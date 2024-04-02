@@ -5,5 +5,5 @@ We will  be using the FERN stack (Firebase, Express, React, Node.js)
 
 
 ## Deployment
-Any changes to the `main` branch should automatically deploy (and be reflected in): https://staging.volunteers.wdcc.co.nz/
+Any changes to the `main` branch should automatically deploy (and be reflected in): https://staging.volunteers.wdcc.co.nz/ \
 In order for the actual website to show changes, need to run Fly (see README.md): https://volunteers.wdcc.co.nz/
