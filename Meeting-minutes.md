@@ -18,6 +18,7 @@
 * Fix Fly deployment to staging
 * Next meeting Tues 9 April from 5-6pm
 * Jos can't make it next meeting (out of Auckland)
+* Fix columns and storypointing in GitHub projects
 
 # Meeting #1
 **Time:** 21/03/2024, 6-7pm \
