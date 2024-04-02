@@ -1,4 +1,19 @@
-## First meeting!
+# Meeting #2
+**Time:** 2/04/2024, 6-7pm \
+**Attendees:** May, Alexis \
+**Missing:** \
+
+## Agenda
+* Check in how everyone's been finding learning the MERN stack (videos)
+* Talk about Amazing Race event!!
+* Daniella shares some designs :)) 
+* We've gotten more info on what the client wants -- we'll go through this
+* If we have time: practice using git, making PRs, merging
+* Developers get a story to work on for the sprint
+
+
+
+# Meeting #1
 **Time:** 21/03/2024, 6-7pm \
 **Attendees:** May, Alexis, Daniella, Charles, Yutaka, Jerry, Jos, John (online) \
 **Missing:** Ezekiel, Henry
