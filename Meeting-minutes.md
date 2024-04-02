@@ -5,7 +5,7 @@
 
 ## Agenda
 * Check in how everyone's been finding learning the MERN stack (videos)
-* Talk about Amazing Race event!!
+* Talk about Amazing Race event!! Sat 13 April 11-2pm at Uni
 * Daniella shares some designs :)) 
 * We've gotten more info on what the client wants -- we'll go through this
 * If we have time: practice using git, making PRs, merging
