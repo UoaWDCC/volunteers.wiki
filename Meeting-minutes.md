@@ -1,6 +1,6 @@
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
-**Attendees:** May, Alexis, Daniella, Ezekiel, Charles \
+**Attendees:** May, Alexis, Daniella, Ezekiel, Charles, Jerry \
 **Missing:** \
 
 ## Agenda
