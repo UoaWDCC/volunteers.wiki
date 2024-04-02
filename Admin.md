@@ -2,7 +2,7 @@
 ### Semester 1
 * ~~Week 2 - Projects Launch Night~~
 * ~~Week 4 - Projects Teams Begins~~
-* Week 9/10 - **Milestone 1**
+* Week 9/10 - **Milestone 1** (Week starting Mon 6 May, or Mon 13 May)
 
 ### Semester 2
 * Week 4 - Milestone 2
