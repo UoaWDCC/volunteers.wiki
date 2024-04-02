@@ -8,6 +8,7 @@
 * Talk about Amazing Race event!! Sat 13 April 11-2pm at Uni
 * Daniella shares some designs :)) 
 * We've gotten more info on what the client wants -- we'll go through this
+* Talk about deployment
 * If we have time: practice using git, making PRs, merging
 * Developers get a story to work on for the sprint
 * First milestone coming up in about a month (6 - 13 May ish)
