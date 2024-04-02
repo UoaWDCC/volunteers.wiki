@@ -1,6 +1,6 @@
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
-**Attendees:** May, Alexis, Daniella, Ezekiel, Charles, Jerry \
+**Attendees:** May, Alexis, Daniella, Ezekiel, Charles, Jerry, John (online), Yutaka, Henry, Jos \
 **Missing:** \
 
 ## Agenda
@@ -16,6 +16,8 @@
 
 ## Takeaways
 * Fix Fly deployment to staging
+* Next meeting Tues 9 April from 5-6pm
+* Jos can't make it next meeting (out of Auckland)
 
 # Meeting #1
 **Time:** 21/03/2024, 6-7pm \
