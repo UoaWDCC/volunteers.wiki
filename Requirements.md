@@ -26,5 +26,5 @@
 * As a user, I have badges and milestones on my profile page
 * As a user, I can message other users/admin
 
-[Google Doc with more details](https://docs.google.com/document/d/1adNS7V2njVtxPFzD3UvsMvkjXPyE59_Y_ELkT4zKUyo/edit?usp=sharing)
+[Google Doc from Client with more details -- WDCC Volunteers Club Web App](https://docs.google.com/document/d/1adNS7V2njVtxPFzD3UvsMvkjXPyE59_Y_ELkT4zKUyo/edit?usp=sharing)
 ## MVP / MVP+ / MLP / Stretch
