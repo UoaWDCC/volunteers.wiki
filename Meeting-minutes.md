@@ -10,6 +10,8 @@
 * We've gotten more info on what the client wants -- we'll go through this
 * If we have time: practice using git, making PRs, merging
 * Developers get a story to work on for the sprint
+* First milestone coming up in about a month (6 - 13 May ish)
+* Project Exec Dhruv will be catching up with each of you individually throughout the project
 
 ## Takeaways
 * Fix Fly deployment to staging
