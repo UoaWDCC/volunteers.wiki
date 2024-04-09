@@ -4,6 +4,14 @@
 **Missing:** 
 
 ## Agenda
+* Amazing race sign-ups (check Events for details, need to RSVP by this Wed 12pm)
+* Go around and talk about work we managed to get done and/or any troubles we're having
+* Design showcase (might be part of the above point)
+* New issues!!!! #24 to #27 + quick refining and storypointing
+* Folder structure and how to make components
+* Deleting branches from the last meeting where we tested making PRs
+* Linking PRs to issues so that they close automatically
+* Storypointing issues
 
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
