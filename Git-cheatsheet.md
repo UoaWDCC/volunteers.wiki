@@ -10,7 +10,7 @@
 | I want to add a file to staging | `git add [filename]` |
 | I want to add all the files I have changed to staging | `git add .` |
 | I want to commit my staged files | `git commit -m "[message goes inside double quotes without square brackets]"` |
-| I want to push my changes to GitHub so other people can access them | `git push` (it might ask you to set an upstream branch) |
+| I want to push my changes to GitHub so other people can access them | `git push` (it might ask you to set an upstream branch, just copy paste the command they give you if so) |
 | I have made changes on the wrong branch! I want to move it to the right one | `git stash` will remove your changes in the current branch, then `git checkout [branch-you-want-the-changes-to-be-in]`, then `git stash pop` will put those changes on your desired branch |
 | I want to undo all my local changes | `will fill in later` |
 
