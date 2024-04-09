@@ -20,6 +20,7 @@
 * May to write up folder structure/convention for making / styling new components
 * May to change fontfamily for everyone so its consolidated
 * Jerry cannot make next meeting due to test
+* In person meeting next week 5pm
 
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
