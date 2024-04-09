@@ -27,6 +27,8 @@ When you work on something:
 * Push your changes by doing `git push`, it may ask you to set upstream branch -- just follow that instruction if it does pop up
 * Now you can go on GitHub and see your branch has had recent changes pushed
 * If you want someone to review all the changes, make a Pull Request.
-* Once the Pull Request is approved (by John or May), you can Merge it with main and your changes will be updated on the main branch
+* Once the Pull Request is approved (by John or May), it is your responsibility as the author to Merge it with main.
+    * Please delete your branch once it has merged with main successfully (the option should pop up after you click Merge).
+    * Now your changes will be updated on the main branch!
 
-** alternatively, you can make a branch from GitHub which is linked to your issue. **
+** alternatively, you can make a branch from GitHub which is linked to your issue. you can also link your PR or branch to the issue so it will move automatically** 
