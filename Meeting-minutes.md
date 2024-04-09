@@ -1,7 +1,7 @@
 # Meeting #3
 **Time:** 9/04/2024, 5-6pm \
 **Attendees:**  \
-**Missing:** 
+**Missing:** Jos
 
 ## Agenda
 * Amazing race sign-ups (check Events for details, need to RSVP by this Wed 12pm)
