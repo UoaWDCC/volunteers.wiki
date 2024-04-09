@@ -5,6 +5,7 @@
 
 ## Agenda
 * Amazing race sign-ups (check Events for details, need to RSVP by this Wed 12pm)
+    * May, Ezekiel, Daniella - nuts, egg, seafood, dairy, kiwifruit, eggplant, Henry, Charles, Yutaka, Alexis, Jos
 * Go around and talk about work we managed to get done and/or any troubles we're having
 * Design showcase (might be part of the above point)
 * New issues!!!! #24 to #27 + quick refining and storypointing
