@@ -1,3 +1,4 @@
+## Folder structure
 `./web` contains the frontend, while `./api` contains the backend. 
 
 * **Images** (such as the WDCC logo) go into `./web/src/assets`
