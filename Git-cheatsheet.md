@@ -18,6 +18,7 @@
 **We do not push directly to the main branch** \
 When you work on something:
 * Check you are on the main branch using `git status` or `git branch`
+    * If you are not in the main branch, do `git checkout main`
 * Pull the latest version of the repo with `git pull`
 * Make a new branch using `git checkout -b new-branch-name`, choose a branch name that describes what you are doing
 * The command above will also move you to the new branch, but you can double check by doing `git branch`
@@ -27,3 +28,5 @@ When you work on something:
 * Now you can go on GitHub and see your branch has had recent changes pushed
 * If you want someone to review all the changes, make a Pull Request.
 * Once the Pull Request is approved (by John or May), you can Merge it with main and your changes will be updated on the main branch
+
+** alternatively, you can make a branch from GitHub which is linked to your issue. **
