@@ -19,6 +19,7 @@
 * Git practices --> after approval, it is author's responsible to press Merge
 * May to write up folder structure/convention for making / styling new components
 * May to change fontfamily for everyone so its consolidated
+* Jerry cannot make next meeting due to test
 
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
