@@ -11,7 +11,6 @@
 * Folder structure and how to make components
 * Deleting branches from the last meeting where we tested making PRs
 * Linking PRs to issues so that they close automatically
-* Storypointing issues
 
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
