@@ -11,7 +11,7 @@
         * Note that `index.css` styling is overridden by more specific styles in componentStyles or pageStyles
 
 ## Making a new component
-* Have a read of the 
+* Have a read of the [git cheatsheet](https://github.com/UoaWDCC/volunteers/wiki/Git-cheatsheet) if you're unfamiliar with git practices.
 * Make a new .tsx file in camel case with the name of the component capitalised e.g. `SideNavbar.tsx`
 * Make a new .css file under the `componentStyles` folder e.g. `SideNavbar.css`
 * Having separate CSS files prevents merge conflicts, although it will look a bit bulky
