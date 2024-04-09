@@ -16,3 +16,4 @@
 * Make a new .css file under the `componentStyles` folder e.g. `SideNavbar.css`
 * Having separate CSS files prevents merge conflicts, although it will look a bit bulky
 * You can test out the look of your component by adding a route in `App.tsx`, which just returns your component. Just remember to remove this before you make your PR
+* Any changes you make will be automatically updated/refreshed on the website everytime you save a file, as long as you already have the backend and frontend running (like we did in the first meeting)
