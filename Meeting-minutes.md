@@ -1,14 +1,14 @@
 # Meeting #3
-**Time:** 9/04/2024, 5-6pm \
-**Attendees:**  \
-**Missing:** Jos
+**Time:** 9/04/2024, 5-6pm, Online \
+**Attendees:**  May, John, Daniella, Yutaka, Alexis, Jerry, Charles, Ezekiel, Henry \
+**Missing:** Jos (said in last meeting he couldn't make it)
 
 ## Agenda
 * Amazing race sign-ups (check Events for details, need to RSVP by this Wed 12pm)
     * May, Ezekiel, Daniella - nuts, egg, seafood, dairy, kiwifruit, eggplant, Henry, Charles, Yutaka, Alexis, Jos
 * Go around and talk about work we managed to get done and/or any troubles we're having
 * Design showcase (might be part of the above point)
-* New issues!!!! #24 to #27 + quick refining and storypointing
+* New issues!!!! #24 to #27 + quick refining and ~~storypointing~~
 * Folder structure and how to make components
 * Deleting branches from the last meeting where we tested making PRs
 * Linking PRs to issues so that they close automatically
