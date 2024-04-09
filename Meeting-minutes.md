@@ -16,6 +16,8 @@
 # Takeaways
 * Daniella - send the Volunteers logo eventually (May to give instructions on how)
 * We use React icons for now
+* Git practices --> after approval, it is author's responsible to press Merge
+* May to write up folder structure/convention for making / styling new components
 
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
