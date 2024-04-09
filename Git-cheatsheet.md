@@ -28,7 +28,7 @@ When you work on something:
 * Now you can go on GitHub and see your branch has had recent changes pushed
 
 
-** alternatively, you can make a branch from GitHub which is linked to your issue. you can also link your PR or branch to the issue so it will move automatically** 
+** alternatively, you can make a branch from GitHub which is linked to your issue. this automatically fills out the branch name, and you will just need to checkout that remote branch on your local before starting work ** 
 
 ## GitHub practices
 * Move your ticket/issue across the board as you go
