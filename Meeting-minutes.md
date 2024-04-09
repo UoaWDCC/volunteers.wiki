@@ -13,6 +13,10 @@
 * Deleting branches from the last meeting where we tested making PRs
 * Linking PRs to issues so that they close automatically
 
+# Takeaways
+* Daniella - send the Volunteers logo eventually (May to give instructions on how)
+* We use React icons for now
+
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
 **Attendees:** May, Alexis, Daniella, Ezekiel, Charles, Jerry, John (online), Yutaka, Henry, Jos \
