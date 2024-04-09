@@ -13,7 +13,7 @@
 * Deleting branches from the last meeting where we tested making PRs
 * Linking PRs to issues so that they close automatically
 
-# Takeaways
+## Takeaways
 * Daniella - send the Volunteers logo eventually (May to give instructions on how)
 * We use React icons for now
 * Git practices --> after approval, it is author's responsible to press Merge
