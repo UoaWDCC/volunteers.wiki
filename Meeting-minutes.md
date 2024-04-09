@@ -1,3 +1,10 @@
+# Meeting #3
+**Time:** 9/04/2024, 5-6pm \
+**Attendees:**  \
+**Missing:** \
+
+## Agenda
+
 # Meeting #2
 **Time:** 2/04/2024, 6-7pm \
 **Attendees:** May, Alexis, Daniella, Ezekiel, Charles, Jerry, John (online), Yutaka, Henry, Jos \
