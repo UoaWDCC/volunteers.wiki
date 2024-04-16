@@ -15,4 +15,4 @@ Yarn add firebase
 anywhere on device:
 yarn global add firebase-tools
 
-.Env File will be secretly emailed to project members.
+.Env File will be secretly emailed to project members.  Place it at the level just within api/src/...
