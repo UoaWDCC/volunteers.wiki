@@ -16,13 +16,9 @@ Our sprint cycle will be every 2 weeks.
 ### Week 1
 * Client updates (just PM and client to get new requirements)
 * Backlog refinement meeting (just PM and TL)
-* **Sprint Review, Retro and Planning (2hr, everybody)**
-* Chat Standup
-* **Dev session**
+* **Sprint Review, Retro and Planning (1-2hr, everybody)**
 ### Week 2
-* **Mid-sprint catchup (1-2 hours)**
-* Chat Standup
-* **Dev session** Sunday midday, hour or so
+* **Mid-sprint catchup / standup (1-2 hours)**
 
 ![image](https://github.com/UoaWDCC/volunteers/assets/119158272/97bd67c1-7b04-4a6b-80a8-05f96630740d)
 
