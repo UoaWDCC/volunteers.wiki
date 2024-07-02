@@ -1,5 +1,9 @@
 ## Motivation
 
+## Pages
+* Home page
+* 
+
 ## Requirements List
 ### High priority
 * As a user, I can view and edit my profile details
