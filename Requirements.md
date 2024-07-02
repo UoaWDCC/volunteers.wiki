@@ -2,7 +2,7 @@
 
 ## Pages
 * Home page
-* 
+* Dashboard
 
 ## Requirements List
 ### High priority
