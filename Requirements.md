@@ -6,7 +6,7 @@
 
 ## Requirements List
 ### High priority
-* As a user, I can view and edit my profile details
+[] As a user, I can view and edit my profile details
 * As a user, I can browse events/view details from a browsing page
 * As a user, I can sign up to events internally (for Volunteers admin to see) with a form pre-filled with my details
 * As a user, I can sign up to events externally (for third-parties) by an external link
