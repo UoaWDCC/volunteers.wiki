@@ -6,6 +6,7 @@ Welcome to the UoAVOL volunteers wiki!
 
 **Solution:** We make a web app for members that can track which events they sign up to, and record their number of hours.
 
+---
 
 # 2025
 | Client requirements  | Tech implementation |
@@ -24,7 +25,7 @@ Our clients are Louisa Murie and Connor Thompson, the Co-Presidents of the UoA V
 Joshua is responsible for keeping in contact with them.
 
 
-## Team!
+## Team
 
 * **Project Manager:** Joshua Mak
 * **Tech Lead:** Joey Back
@@ -38,7 +39,7 @@ Joshua is responsible for keeping in contact with them.
 * **Developer:** Salomia Joby
 * **Developer:** Vikram Varadarajan
 
-
+---
 # 2024
 | Client requirements  | Tech implementation |
 | -------------------- | ------------------- |
@@ -53,7 +54,7 @@ Joshua is responsible for keeping in contact with them.
 Our clients are Sheng-Ya and Uvindu, the Co-Presidents of the UoA Volunteers Club. \
 May is responsible for keeping in contact with them.
 
-## Team!
+## Team
 
 * **Project Manager:** May Gan 
 * **Tech Lead:** John Moore
