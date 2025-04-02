@@ -6,6 +6,38 @@ Welcome to the UoAVOL volunteers wiki!
 
 **Solution:** We make a web app for members that can track which events they sign up to, and record their number of hours.
 
+
+# 2025
+| Client requirements  | Tech implementation |
+| -------------------- | ------------------- |
+| Admin can create 'events' on the website that correspond to a third-party volunteering event | Authentication/Authorisation (Firebase), Google Calendar API, Create Event webpage |
+| Members can browse and sign up to events through the UOAVOL website | Authentication (Firebase), Events webpage, Form |
+| Members receive reminders on event details | Google Calendar API     |
+| Admin can 'validate' that the member has attended the event   | Authorisation, ?   |
+| Admin/Members can see how many hours of volunteering have been done | Dashboard or Summary webpage, Leaderboard ? |
+
+## Client
+
+Our clients are Louisa Murie and Connor Thompson, the Co-Presidents of the UoA Volunteers Club. \
+Joshua is responsible for keeping in contact with them.
+
+
+## Team!
+
+* **Project Manager:** Joshua Mak
+* **Tech Lead:** Joey Back
+* **Designer:** Nakyung Lee
+* **Developer:** Da Wan
+* **Developer:** Igor Moreira Castro
+* **Developer:** Jan Karlo Nito
+* **Developer:** Julia Venice Escoto
+* **Developer:** Kihyun Kim
+* **Developer:** Peter Cheong
+* **Developer:** Salomia Joby
+* **Developer:** Vikram Varadarajan
+
+
+#2024
 | Client requirements  | Tech implementation |
 | -------------------- | ------------------- |
 | Admin can create 'events' on the website that correspond to a third-party volunteering event | Authentication/Authorisation (Firebase), Google Calendar API, Create Event webpage |
@@ -21,20 +53,6 @@ May is responsible for keeping in contact with them.
 
 ## Team!
 
-### 2025
-* **Project Manager:** Joshua Mak
-* **Tech Lead:** Joey Back
-* **Designer:** Nakyung Lee
-* **Developer:** Da Wan
-* **Developer:** Igor Moreira Castro
-* **Developer:** Jan Karlo Nito
-* **Developer:** Julia Venice Escoto
-* **Developer:** Kihyun Kim
-* **Developer:** Peter Cheong
-* **Developer:** Salomia Joby
-* **Developer:** Vikram Varadarajan
-
-### 2024
 * **Project Manager:** May Gan 
 * **Tech Lead:** John Moore
 * **Designer:** Daniella Lim-Yip
