@@ -21,6 +21,20 @@ May is responsible for keeping in contact with them.
 
 ## Team!
 
+### 2025
+* **Project Manager:** Joshua Mak
+* **Tech Lead:** Joey Back
+* **Designer:** Nakyung Lee
+* **Developer:** Da Wan
+* **Developer:** Igor Moreira Castro
+* **Developer:** Jan Karlo Nito
+* **Developer:** Julia Venice Escoto
+* **Developer:** Kihyun Kim
+* **Developer:** Peter Cheong
+* **Developer:** Salomia Joby
+* **Developer:** Vikram Varadarajan
+
+### 2024
 * **Project Manager:** May Gan 
 * **Tech Lead:** John Moore
 * **Designer:** Daniella Lim-Yip
